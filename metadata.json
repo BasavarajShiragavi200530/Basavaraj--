@@ -1,0 +1,5 @@
+{
+  "name": "FOL Medical Diagnosis Chatbot",
+  "description": "An explainable medical diagnosis tool using First-Order Logic (FOL) reasoning and local knowledge bases for educational purposes.",
+  "requestFramePermissions": []
+}
